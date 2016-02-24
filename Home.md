@@ -1,0 +1,1 @@
+This repository contains game development samples published by the Xbox Advanced Technology Group.

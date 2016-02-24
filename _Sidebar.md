@@ -7,3 +7,5 @@
 # Related Projects
 
 [DirectXTK](https://github.com/Microsoft/DirectXTK)
+
+[DirectX-Graphics-Samples](https://github.com/Microsoft/DirectX-Graphics-Samples)

@@ -6,6 +6,8 @@
 
 # Related Projects
 
-[DirectXTK](https://github.com/Microsoft/DirectXTK)
+[DirectX Tool Kit](https://github.com/Microsoft/DirectXTK)
 
 [DirectX-Graphics-Samples](https://github.com/Microsoft/DirectX-Graphics-Samples)
+
+[directx-vs-templates](https://github.com/walbourn/directx-vs-templates)

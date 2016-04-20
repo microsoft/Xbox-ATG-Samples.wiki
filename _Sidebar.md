@@ -10,4 +10,6 @@
 
 [DirectX-Graphics-Samples](https://github.com/Microsoft/DirectX-Graphics-Samples)
 
+[Windows-universal-samples](https://github.com/Microsoft/Windows-universal-samples)
+
 [directx-vs-templates](https://github.com/walbourn/directx-vs-templates)

@@ -1,5 +1,5 @@
 # For Use
-* universal Windows apps for Windows 10
+* Universal Windows Platform apps
 
 # For Development
 * Visual Studio 2015

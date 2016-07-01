@@ -8,6 +8,8 @@
 
 [DirectX Tool Kit](https://github.com/Microsoft/DirectXTK)
 
+[DirectXTK12](https://github.com/Microsoft/DirectXTK12)
+
 [DirectX-Graphics-Samples](https://github.com/Microsoft/DirectX-Graphics-Samples)
 
 [Windows-universal-samples](https://github.com/Microsoft/Windows-universal-samples)

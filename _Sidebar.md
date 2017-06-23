@@ -10,6 +10,8 @@
 
 [DirectXTK12](https://github.com/Microsoft/DirectXTK12)
 
+[Xbox-LIVE-Samples](https://github.com/Microsoft/xbox-live-samples)
+
 [DirectX-Graphics-Samples](https://github.com/Microsoft/DirectX-Graphics-Samples)
 
 [Windows-universal-samples](https://github.com/Microsoft/Windows-universal-samples)

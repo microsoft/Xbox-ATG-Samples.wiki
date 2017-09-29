@@ -1,5 +1,6 @@
 # For Use
-* Universal Windows Platform apps
+* Universal Windows Platform apps on Windows 10
+* Windows 7 SP1 or later
 
 # For Development
 * Visual Studio 2015 Update 3

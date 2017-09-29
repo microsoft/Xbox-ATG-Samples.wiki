@@ -2,7 +2,8 @@
 * Universal Windows Platform apps
 
 # For Development
-* Visual Studio 2015
+* Visual Studio 2015 Update 3
+* Visual Studio 2017
 
 # Related Projects
 

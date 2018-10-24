@@ -1,6 +1,8 @@
 # For Use
-* Universal Windows Platform apps on Windows 10
-* Windows 7 SP1 or later
+* Universal Windows Platform apps
+* Windows 10
+* Windows 8.1
+* Windows 7 Service Pack 1 with KB2670838
 
 # For Development
 * Visual Studio 2015 Update 3

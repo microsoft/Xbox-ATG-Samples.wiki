@@ -3,6 +3,7 @@
 * Windows 10
 * Windows 8.1
 * Windows 7 Service Pack 1 with KB2670838
+* Xbox One
 
 # For Development
 * Visual Studio 2015 Update 3

@@ -17,6 +17,8 @@
 
 [Xbox-LIVE-Samples](https://github.com/Microsoft/xbox-live-samples)
 
+[Xbox-GDK-Samples](https://github.com/microsoft/Xbox-GDK-Samples)
+
 [DirectX-Graphics-Samples](https://github.com/Microsoft/DirectX-Graphics-Samples)
 
 [Windows-universal-samples](https://github.com/Microsoft/Windows-universal-samples)

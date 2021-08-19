@@ -1,3 +1,7 @@
+**These samples are for the older Xbox One XDK. For the latest Xbox ATG samples using the Microsoft GDK, see [Xbox-GDK-Samples](https://github.com/microsoft/Xbox-GDK-Samples/).**
+
+<hr />
+
 This repository contains game development samples published by the Microsoft Xbox Advanced Technology Group for Xbox One XDK and the Universal Windows Platform (UWP).
 
 Each sample includes a ``Readme.docx`` file with details about the sample.
